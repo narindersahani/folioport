@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Applications/XAMPP/xamppfiles/htdocs/learning/nextjs-project/folioport/app/loading.tsx"],"sourcesContent":["// # Global loader\nexport default function Loading() {\n    return (\n      <div className=\"flex h-screen items-center justify-center bg-gradient-to-b from-slate-900 to-slate-800 text-white\">\n        <div className=\"text-center\">\n          <div className=\"animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-cyan-400 mx-auto mb-4\"></div>\n          <p className=\"text-sm tracking-wide\">Loading your experience...</p>\n        </div>\n      </div>\n    );\n  }\n  "],"names":[],"mappings":"AAAA,kBAAkB;;;;;;;AACH,SAAS;IACpB,qBACE,8OAAC;QAAI,WAAU;kBACb,cAAA,8OAAC;YAAI,WAAU;;8BACb,8OAAC;oBAAI,WAAU;;;;;;8BACf,8OAAC;oBAAE,WAAU;8BAAwB;;;;;;;;;;;;;;;;;AAI7C"}}]
+}
